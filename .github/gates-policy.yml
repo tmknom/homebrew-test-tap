@@ -6,3 +6,8 @@ callers:
     permissions:
       contents: write
       pull_requests: write
+  - repository_id: "472108873"
+    repository_name: playground-workflows
+    permissions:
+      contents: write
+      pull_requests: write
