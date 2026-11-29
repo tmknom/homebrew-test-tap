@@ -5,49 +5,32 @@
 class PlaygroundWorkflows < Formula
   desc "Debugging on GitHub Actions"
   homepage "https://github.com/tmknom/playground-workflows"
-  version "1.3.0"
   license "Apache-2.0"
 
   on_macos do
-    if Hardware::CPU.intel?
-      url "https://github.com/tmknom/playground-workflows/releases/download/v1.3.0/playground-workflows_1.3.0_darwin_amd64"
-      sha256 "3a734c70686f29717c351ceee6d16e773f3e9ae698e6d73fbce14203b4717499"
-
-      def install
-        bin.install "playground-workflows_1.3.0_darwin_amd64" => "playground-workflows"
-      end
+    on_intel do
+      url "https://github.com/tmknom/playground-workflows/releases/download/v1.3.1/playground-workflows_1.3.1_darwin_amd64"
+      sha256 "2f29035d38b6e3ccd636b18c9e97d14f1b10f62c3b9ee6b9831a256e408a43ed"
     end
-    if Hardware::CPU.arm?
-      url "https://github.com/tmknom/playground-workflows/releases/download/v1.3.0/playground-workflows_1.3.0_darwin_arm64"
-      sha256 "20e4ebc7a5e836bfe2300cc1b7f5087446cf1c8346bbe236b3a1f5e12564b5c5"
-
-      def install
-        bin.install "playground-workflows_1.3.0_darwin_arm64" => "playground-workflows"
-      end
+    on_arm do
+      url "https://github.com/tmknom/playground-workflows/releases/download/v1.3.1/playground-workflows_1.3.1_darwin_arm64"
+      sha256 "a953a690197d6359da3ad51674cdd68a3d1c9ba2eae87ea29c0d666236bd4ddf"
     end
   end
 
   on_linux do
-    if Hardware::CPU.intel?
-      if Hardware::CPU.is_64_bit?
-        url "https://github.com/tmknom/playground-workflows/releases/download/v1.3.0/playground-workflows_1.3.0_linux_amd64"
-        sha256 "ebc68f38c41410aef3b2f3f71ba133878243b18cde7df7c864d9f8c2551bdb55"
-
-        def install
-          bin.install "playground-workflows_1.3.0_linux_amd64" => "playground-workflows"
-        end
-      end
+    on_intel do
+      url "https://github.com/tmknom/playground-workflows/releases/download/v1.3.1/playground-workflows_1.3.1_linux_amd64"
+      sha256 "e2c8182212be2f73b9c16e3f05a2b5c10a076d2eee4d2674855a5c8e972eb9dc"
     end
-    if Hardware::CPU.arm?
-      if Hardware::CPU.is_64_bit?
-        url "https://github.com/tmknom/playground-workflows/releases/download/v1.3.0/playground-workflows_1.3.0_linux_arm64"
-        sha256 "a512d4257412534a82d67595fe1f1f9e6b49f5c87ffedd682810ec5f0b1667c0"
-
-        def install
-          bin.install "playground-workflows_1.3.0_linux_arm64" => "playground-workflows"
-        end
-      end
+    on_arm do
+      url "https://github.com/tmknom/playground-workflows/releases/download/v1.3.1/playground-workflows_1.3.1_linux_arm64"
+      sha256 "663f2d3b8e6a92b4d63a51bb40ad0c2011d8aa2973e27e33feb387d00815317b"
     end
+  end
+
+  def install
+    bin.install File.basename(stable.url) => "playground-workflows"
   end
 
   test do
