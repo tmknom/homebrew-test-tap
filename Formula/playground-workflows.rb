@@ -9,23 +9,23 @@ class PlaygroundWorkflows < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/tmknom/playground-workflows/releases/download/v1.3.1/playground-workflows_1.3.1_darwin_amd64"
-      sha256 "2f29035d38b6e3ccd636b18c9e97d14f1b10f62c3b9ee6b9831a256e408a43ed"
+      url "https://github.com/tmknom/playground-workflows/releases/download/v1.3.2/playground-workflows_1.3.2_darwin_amd64"
+      sha256 "ee30b2d73df9a0cd7ce6cbfeb69e80337fd9c7e05eeec4b25cfa4ca23377b902"
     end
     on_arm do
-      url "https://github.com/tmknom/playground-workflows/releases/download/v1.3.1/playground-workflows_1.3.1_darwin_arm64"
-      sha256 "a953a690197d6359da3ad51674cdd68a3d1c9ba2eae87ea29c0d666236bd4ddf"
+      url "https://github.com/tmknom/playground-workflows/releases/download/v1.3.2/playground-workflows_1.3.2_darwin_arm64"
+      sha256 "0f90c00ce2322f2dac3ca1491d21f5224a6950159408726743c60b2c5e9e364f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/tmknom/playground-workflows/releases/download/v1.3.1/playground-workflows_1.3.1_linux_amd64"
-      sha256 "e2c8182212be2f73b9c16e3f05a2b5c10a076d2eee4d2674855a5c8e972eb9dc"
+      url "https://github.com/tmknom/playground-workflows/releases/download/v1.3.2/playground-workflows_1.3.2_linux_amd64"
+      sha256 "e4a17db247512765f0a8eaa3b5d8128d08a92e5ef40ebbc885a609297bb23856"
     end
     on_arm do
-      url "https://github.com/tmknom/playground-workflows/releases/download/v1.3.1/playground-workflows_1.3.1_linux_arm64"
-      sha256 "663f2d3b8e6a92b4d63a51bb40ad0c2011d8aa2973e27e33feb387d00815317b"
+      url "https://github.com/tmknom/playground-workflows/releases/download/v1.3.2/playground-workflows_1.3.2_linux_arm64"
+      sha256 "f23df8bfb6fadb6c2e4572429aca4dc74a6df4847ae47f7f1c960fb570b63f75"
     end
   end
 
