@@ -1,8 +1,10 @@
 # GATES repository policy.
 # Allows the release workflows to open pull requests that update Homebrew formulae.
-callers:
-  - repository_id: "472108873"
-    repository_name: playground-workflows
+version: v1alpha1
+policy:
+  - claims:
+      repository_id: "472108873"
+      repository: tmknom/playground-workflows
     permissions:
       contents: write
       pull_requests: write
